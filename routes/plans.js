@@ -15,7 +15,6 @@ router.get('/', authMiddleware(), async (req, res) => {
   }
 });
 
-
 // Vérifie si limite atteinte (3 plans gratuits)
 router.get('/check-limit', authMiddleware(), async (req, res) => {
   try {
